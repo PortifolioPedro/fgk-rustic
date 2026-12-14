@@ -30,7 +30,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 
 /* NAV */
 nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;mix-blend-mode:normal;background:linear-gradient(180deg,rgba(6,33,22,.82),transparent)}
-.logo{display:flex;align-items:center;gap:14px}.logo img{width:64px;height:64px;object-fit:cover;border-radius:50%;border:1px solid rgba(230,200,122,.65);box-shadow:0 10px 28px rgba(0,0,0,.45)}.logo span{font-family:Georgia,serif;font-size:26px;letter-spacing:.06em}
+.logo{display:flex;align-items:center;gap:14px}.logo img{width:64px;height:66px;object-fit:contain;background:#173f3a;border-radius:16px;border:1px solid rgba(230,200,122,.65);box-shadow:0 10px 28px rgba(0,0,0,.45)}.logo span{font-family:Georgia,serif;font-size:26px;letter-spacing:.06em}
 .logo b{color:var(--dourado2);font-weight:400;font-style:italic}
 .nav-links{display:flex;gap:34px;align-items:center;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
 .nav-links a{opacity:.85;transition:.3s}.nav-links a:hover{opacity:1;color:var(--dourado2)}
@@ -57,8 +57,8 @@ nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:spac
 .scroll-hint::after{content:"";width:64px;height:1px;background:var(--dourado);animation:pulso 2.2s infinite}
 @keyframes pulso{0%,100%{transform:scaleX(.4);transform-origin:left}50%{transform:scaleX(1)}}
 
-.hero-logo{position:absolute;z-index:5;right:4vw;top:13vh;width:190px;height:190px;object-fit:cover;border-radius:50%;border:1px solid rgba(230,200,122,.7);box-shadow:0 28px 70px rgba(0,0,0,.55)}
-@media(max-width:900px){.hero-logo{width:112px;height:112px;top:11vh;right:6vw}.logo img{width:52px;height:52px}.logo span{font-size:22px}}
+.hero-logo{position:absolute;z-index:5;right:4vw;top:13vh;width:190px;height:auto;object-fit:contain;background:#173f3a;border-radius:28px;border:1px solid rgba(230,200,122,.7);box-shadow:0 28px 70px rgba(0,0,0,.55)}
+@media(max-width:900px){.hero-logo{width:112px;height:auto;top:11vh;right:6vw;border-radius:20px}.logo img{width:52px;height:52px}.logo span{font-size:22px}}
 /* MARQUEE */
 .marquee{border-top:1px solid rgba(201,162,75,.4);border-bottom:1px solid rgba(201,162,75,.4);background:var(--verde);overflow:hidden;padding:20px 0}
 .marquee-trilho{display:flex;width:max-content;animation:rola 30s linear infinite}
